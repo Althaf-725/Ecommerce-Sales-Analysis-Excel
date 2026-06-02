@@ -141,8 +141,8 @@ Successfully transformed raw ecommerce sales data into an interactive dashboard 
 
 Aspiring Data Analyst
 
-- GitHub: https://github.com/yourusername
-- LinkedIn: https://linkedin.com/in/yourprofile
+- GitHub:[https://github.com/Althaf-725]
+- LinkedIn:[https://www.linkedin.com/in/shaik-althaf-basha-data-analyst/?lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base_contact_details%3BpHlxWl82SayTR%2Bz3QFRasw%3D%3D]
 
 ---
 
